@@ -1,6 +1,4 @@
 <h1 align="center">⭑ 💾✍💭 MAS MultiName FAQ/Wiki 👥💞🛠 ⭑</h1>
-<h3 align="center">"Let me write this down!" ~ Monika </h3>
-
 ## What is this submod? What's the usecase here? 
 > This is a submod for a DDLC mod called "Monika After Story", which allows the player to save multiple names to a list for easier switching! It's not written for one specific group in mind, if you need to switch names in a list or try names out, those are options here.
 
