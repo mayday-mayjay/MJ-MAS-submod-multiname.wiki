@@ -23,3 +23,8 @@
 > This submod has been made and tested with version 0.12.15 in the english-windows version of MAS. 
 > This submod is not built for the ren'py 8/python 3 MAS update, and will have to be updated when the time comes.
 > Mobile/translations aren't officially supported in MAS so it may or may not work, use at own risk.
+
+## Something isn't working, how do I ask for help?
+> Either open an issue on this repo, or go to my submod-related server [here](https://discord.gg/Tx23rczN8N).
+
+![Discord server invitation](https://discordapp.com/api/guilds/957814201311694870/widget.png?style=banner3)
